@@ -1,10 +1,11 @@
 name: seg3
 on:
- workflow_dispatch
+   workflow_dispatch:
 jobs:
   job01:
-    runs-on:ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
+<<<<<<< HEAD
       - name:welcome step
         run:echo "welcome at the very first wf"
   jobs02:
@@ -13,3 +14,9 @@ jobs:
       - name: second step
         run: echo "i have added 2 job"
         
+=======
+      - name: welcome step
+        run: echo "welcome at the very first wf"
+      
+        
+>>>>>>> 696bc84ed5c529a2201231b297ce83ef8eef0b01
