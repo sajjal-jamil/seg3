@@ -12,6 +12,10 @@ jobs:
     steps:
       - name: second step
         run: echo "i have added 2 job"
+      - name: check few installations
+        run:
+         git --version
+         npm --version
         
 
 
